@@ -213,8 +213,8 @@
     "objectID": "chapter1.html#closing-line",
     "href": "chapter1.html#closing-line",
     "title": "2  What is Meta-Modeling?",
-    "section": "2.10 Closing Line",
-    "text": "2.10 Closing Line\n\nMeta-modeling is not about understanding systems. It is about defining how systems can be understood, constructed, and reproduced.",
+    "section": "2.11 Closing Line",
+    "text": "2.11 Closing Line\n\nMeta-modeling is not about understanding systems. It is about defining how systems can be understood, constructed, and reproduced.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>What is Meta-Modeling?</span>"
     ]
@@ -333,8 +333,8 @@
     "objectID": "chapter2.html#closing-line",
     "href": "chapter2.html#closing-line",
     "title": "3  Why Most People Only See Instances",
-    "section": "3.11 Closing Line",
-    "text": "3.11 Closing Line\n\nMost people collect examples. Few people extract structure. Only those who extract structure can build systems.",
+    "section": "3.12 Closing Line",
+    "text": "3.12 Closing Line\n\nMost people collect examples. Few people extract structure. Only those who extract structure can build systems.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Why Most People Only See Instances</span>"
     ]
@@ -463,8 +463,8 @@
     "objectID": "chapter3.html#closing-line",
     "href": "chapter3.html#closing-line",
     "title": "4  Decomposition: Objects / States / Actions",
-    "section": "4.12 Closing Line",
-    "text": "4.12 Closing Line\n\nTo build systems, you must first see what exists, what changes, and what causes change. Everything else is detail.",
+    "section": "4.13 Closing Line",
+    "text": "4.13 Closing Line\n\nTo build systems, you must first see what exists, what changes, and what causes change. Everything else is detail.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Decomposition: Objects / States / Actions</span>"
     ]
@@ -613,8 +613,8 @@
     "objectID": "chapter4.html#closing-line",
     "href": "chapter4.html#closing-line",
     "title": "5  Flow & Dependency",
-    "section": "5.14 Closing Line",
-    "text": "5.14 Closing Line\n\nFlow shows how a system moves. Dependency shows what makes that movement possible. Together, they define how a system works.",
+    "section": "5.15 Closing Line",
+    "text": "5.15 Closing Line\n\nFlow shows how a system moves. Dependency shows what makes that movement possible. Together, they define how a system works.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Flow & Dependency</span>"
     ]
@@ -903,8 +903,8 @@
     "objectID": "chapter6.html#closing-line",
     "href": "chapter6.html#closing-line",
     "title": "7  From Instance to Pattern",
-    "section": "7.14 Closing Line",
-    "text": "7.14 Closing Line\n\nAn instance shows what happened once. A pattern reveals what can happen again. Only patterns can be turned into systems.",
+    "section": "7.15 Closing Line",
+    "text": "7.15 Closing Line\n\nAn instance shows what happened once. A pattern reveals what can happen again. Only patterns can be turned into systems.",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>From Instance to Pattern</span>"
     ]
@@ -1333,8 +1333,8 @@
     "objectID": "chapter9.html#closing-line",
     "href": "chapter9.html#closing-line",
     "title": "10  Parameterization",
-    "section": "10.14 Closing Line",
-    "text": "10.14 Closing Line\n\nConstants define stability. Parameters define controlled change. Together, they make systems both reliable and flexible.",
+    "section": "10.15 Closing Line",
+    "text": "10.15 Closing Line\n\nConstants define stability. Parameters define controlled change. Together, they make systems both reliable and flexible.",
     "crumbs": [
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Parameterization</span>"
     ]
@@ -1783,8 +1783,8 @@
     "objectID": "chapter12.html#closing-line",
     "href": "chapter12.html#closing-line",
     "title": "13  From Workflow to System",
-    "section": "13.13 Closing Line",
-    "text": "13.13 Closing Line\n\nA workflow tells you what to do. A system defines how results are generated. Only systems can be reused, scaled, and controlled.",
+    "section": "13.14 Closing Line",
+    "text": "13.14 Closing Line\n\nA workflow tells you what to do. A system defines how results are generated. Only systems can be reused, scaled, and controlled.",
     "crumbs": [
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>From Workflow to System</span>"
     ]
@@ -2223,8 +2223,8 @@
     "objectID": "chapter15.html#closing-line",
     "href": "chapter15.html#closing-line",
     "title": "16  Scaling Through Composition",
-    "section": "16.14 Closing Line",
-    "text": "16.14 Closing Line\n\nComposition turns addition into multiplication. When structure is preserved and variation is controlled, systems scale not by effort, but by combination.",
+    "section": "16.15 Closing Line",
+    "text": "16.15 Closing Line\n\nComposition turns addition into multiplication. When structure is preserved and variation is controlled, systems scale not by effort, but by combination.",
     "crumbs": [
       "<span class='chapter-number'>16</span>  <span class='chapter-title'>Scaling Through Composition</span>"
     ]
@@ -2663,8 +2663,8 @@
     "objectID": "chapter18.html#closing-line",
     "href": "chapter18.html#closing-line",
     "title": "19  Cross-Domain Transfer",
-    "section": "19.15 Closing Line",
-    "text": "19.15 Closing Line\n\nContent belongs to domains. Structure belongs everywhere. Those who see structure can move across domains without starting over.",
+    "section": "19.16 Closing Line",
+    "text": "19.16 Closing Line\n\nModeling creates systems. Meta-modeling creates the process that creates systems. Once the process is defined, system design becomes repeatable.",
     "crumbs": [
       "<span class='chapter-number'>19</span>  <span class='chapter-title'>Cross-Domain Transfer</span>"
     ]
@@ -2813,8 +2813,8 @@
     "objectID": "chapter19.html#closing-line",
     "href": "chapter19.html#closing-line",
     "title": "20  System of Systems",
-    "section": "20.14 Closing Line",
-    "text": "20.14 Closing Line\n\nA single system produces outcomes. A system of systems produces capabilities. Through layered composition, complexity becomes structured and scalable.",
+    "section": "20.15 Closing Line",
+    "text": "20.15 Closing Line\n\nA single system produces outcomes. A system of systems produces capabilities. Through layered composition, complexity becomes structured and scalable.",
     "crumbs": [
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>System of Systems</span>"
     ]
@@ -2953,8 +2953,8 @@
     "objectID": "chapter20.html#closing-line",
     "href": "chapter20.html#closing-line",
     "title": "21  AI Workflows as Systems",
-    "section": "21.13 Closing Line",
-    "text": "21.13 Closing Line\n\nA prompt produces an answer. A pipeline produces a process. A system produces a generator. Only the last can scale.",
+    "section": "21.14 Closing Line",
+    "text": "21.14 Closing Line\n\nA prompt produces an answer. A pipeline produces a process. A system produces a generator. Only the last can scale.",
     "crumbs": [
       "<span class='chapter-number'>21</span>  <span class='chapter-title'>AI Workflows as Systems</span>"
     ]
@@ -4023,10 +4023,290 @@
     "objectID": "chapter27.html#final-statement",
     "href": "chapter27.html#final-statement",
     "title": "28  Final Chapter — You Are a System Designer",
-    "section": "28.12 Final Statement",
-    "text": "28.12 Final Statement\n\nYou no longer solve problems directly. You design systems that solve them. You no longer operate within structure. You define it.",
+    "section": "28.13 Final Statement",
+    "text": "28.13 Final Statement\n\nYou no longer solve problems directly. You design systems that solve them. You no longer operate within structure. You define it.",
     "crumbs": [
       "<span class='chapter-number'>28</span>  <span class='chapter-title'>Final Chapter — You Are a System Designer</span>"
+    ]
+  },
+  {
+    "objectID": "chapter1.html#related-chapters",
+    "href": "chapter1.html#related-chapters",
+    "title": "2  What is Meta-Modeling?",
+    "section": "2.10 Related Chapters",
+    "text": "2.10 Related Chapters\n\nChapter 2: Explores why most people only see instances and the limitations of instance-based thinking\nChapter 3: Introduces the universal language of objects, states, and actions for structural decomposition\nChapter 18: Models the modeling process itself, transforming modeling from intuition to a structured process\nGlossary: Detailed definitions of meta-modeling and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>What is Meta-Modeling?</span>"
+    ]
+  },
+  {
+    "objectID": "chapter2.html#related-chapters",
+    "href": "chapter2.html#related-chapters",
+    "title": "3  Why Most People Only See Instances",
+    "section": "3.11 Related Chapters",
+    "text": "3.11 Related Chapters\n\nChapter 1: Introduces the distinction between modeling and meta-modeling\nChapter 6: Shows the transition from instances to patterns\nChapter 7: Explains how to abstract from instances to reusable structures\nGlossary: Definitions of instances and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Why Most People Only See Instances</span>"
+    ]
+  },
+  {
+    "objectID": "chapter3.html#related-chapters",
+    "href": "chapter3.html#related-chapters",
+    "title": "4  Decomposition: Objects / States / Actions",
+    "section": "4.12 Related Chapters",
+    "text": "4.12 Related Chapters\n\nChapter 4: Builds on objects/states/actions by introducing flow and dependency\nChapter 5: Extends decomposition by identifying invariants—what remains fixed\nChapter 9: Shows how decomposition enables modularity and composition\nChapter 18: Uses objects/states/actions as the foundation for modeling the modeling process\nGlossary: Definitions of objects, states, actions, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Decomposition: Objects / States / Actions</span>"
+    ]
+  },
+  {
+    "objectID": "chapter4.html#related-chapters",
+    "href": "chapter4.html#related-chapters",
+    "title": "5  Flow & Dependency",
+    "section": "5.14 Related Chapters",
+    "text": "5.14 Related Chapters\n\nChapter 3: Introduces objects, states, and actions as the foundation\nChapter 5: Explores invariants—the structural elements that remain fixed\nChapter 22: Applies flow concepts to business process modeling\nGlossary: Definitions of flow, dependency, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Flow & Dependency</span>"
+    ]
+  },
+  {
+    "objectID": "chapter6.html#related-chapters",
+    "href": "chapter6.html#related-chapters",
+    "title": "7  From Instance to Pattern",
+    "section": "7.14 Related Chapters",
+    "text": "7.14 Related Chapters\n\nChapter 2: Explores why people get stuck at the instance level\nChapter 7: Shows how patterns are transformed into templates\nChapter 8: Explains structural templates as formalized patterns\nChapter 10: Demonstrates how patterns enable parameterization\nGlossary: Definitions of instances, patterns, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>From Instance to Pattern</span>"
+    ]
+  },
+  {
+    "objectID": "chapter9.html#related-chapters",
+    "href": "chapter9.html#related-chapters",
+    "title": "10  Parameterization",
+    "section": "10.14 Related Chapters",
+    "text": "10.14 Related Chapters\n\nChapter 10: Shows how modularity enables parameterization\nChapter 15: Demonstrates scaling through composition\nChapter 19: Introduces system of systems through layered composition\nGlossary: Definitions of modularity, composition, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Parameterization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter12.html#related-chapters",
+    "href": "chapter12.html#related-chapters",
+    "title": "13  From Workflow to System",
+    "section": "13.13 Related Chapters",
+    "text": "13.13 Related Chapters\n\nChapter 3: Shows how to decompose workflows into objects, states, and actions\nChapter 11: Explores reusability as a design constraint\nChapter 13: Extends systems to support generativity\nChapter 20: Applies system design principles to AI workflows\nGlossary: Definitions of systems, workflows, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>From Workflow to System</span>"
+    ]
+  },
+  {
+    "objectID": "chapter15.html#related-chapters",
+    "href": "chapter15.html#related-chapters",
+    "title": "16  Scaling Through Composition",
+    "section": "16.14 Related Chapters",
+    "text": "16.14 Related Chapters\n\nChapter 9: Introduces modularity and composition as foundational principles\nChapter 14: Explains systems as generators, which enable compositional scaling\nChapter 19: Extends composition to system of systems\nGlossary: Definitions of composition and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Scaling Through Composition</span>"
+    ]
+  },
+  {
+    "objectID": "chapter18.html#related-chapters",
+    "href": "chapter18.html#related-chapters",
+    "title": "19  Cross-Domain Transfer",
+    "section": "19.15 Related Chapters",
+    "text": "19.15 Related Chapters\n\nChapter 1: Defines meta-modeling as modeling how systems are constructed\nChapter 3-10: Provide the building blocks for the modeling process\nChapter 19: Introduces a DSL for meta-modeling\nChapter 20: Shows how meta-modeling applies to AI workflows\nGlossary: Definitions of modeling, meta-modeling, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Cross-Domain Transfer</span>"
+    ]
+  },
+  {
+    "objectID": "chapter19.html#related-chapters",
+    "href": "chapter19.html#related-chapters",
+    "title": "20  System of Systems",
+    "section": "20.14 Related Chapters",
+    "text": "20.14 Related Chapters\n\nChapter 9: Introduces modularity and composition\nChapter 15: Explains scaling through composition\nChapter 20: Applies system of systems to AI workflows\nGlossary: Definitions of system of systems and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>System of Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapter20.html#related-chapters",
+    "href": "chapter20.html#related-chapters",
+    "title": "21  AI Workflows as Systems",
+    "section": "21.13 Related Chapters",
+    "text": "21.13 Related Chapters\n\nChapter 12: Distinguishes between workflows and systems\nChapter 14: Explains systems as generators\nChapter 19: Shows how AI systems fit into system of systems\nChapter 21: Applies system design to content generation\nGlossary: Definitions of prompts, pipelines, systems, and related concepts",
+    "crumbs": [
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>AI Workflows as Systems</span>"
+    ]
+  },
+  {
+    "objectID": "chapter27.html#related-chapters",
+    "href": "chapter27.html#related-chapters",
+    "title": "28  Final Chapter — You Are a System Designer",
+    "section": "28.12 Related Chapters",
+    "text": "28.12 Related Chapters\n\nIndex: Establishes the core thesis: from execution to design\nChapter 1: Introduces meta-modeling as the foundation\nChapter 18: Shows how to model the modeling process itself\nChapter 25: Explains how to design personal systems\nChapter 26: Explores structural power and control\nGlossary: Comprehensive definitions of all concepts",
+    "crumbs": [
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Final Chapter — You Are a System Designer</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html",
+    "href": "glossary.html",
+    "title": "29  Glossary",
+    "section": "",
+    "text": "29.1 A",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#a",
+    "href": "glossary.html#a",
+    "title": "29  Glossary",
+    "section": "",
+    "text": "29.1.1 Abstraction\nDefinition: The operation of removing domain-specific details while preserving structural relationships.\nKey Distinction: - Abstraction preserves structure while removing details - Compression reduces information and may destroy structure\nRelated Chapters: Chapter 7\n\n\n29.1.2 Action\nDefinition: An operation or transformation that causes an object’s state to change.\nPurpose: Describes how a system moves from one state to another.\nFormula: Object(State A) --[Action]--&gt; Object(State B)\nRelated Chapters: Chapter 3\n\n\n29.1.3 Anti-Entropy\nDefinition: The continuous effort to maintain and build structure against natural disorder.\nMechanisms: Structuring, standardization, parameterization, modularization\nRelated Chapters: Chapter 24",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#c",
+    "href": "glossary.html#c",
+    "title": "29  Glossary",
+    "section": "29.2 C",
+    "text": "29.2 C\n\n29.2.1 Composition\nDefinition: The way modules are connected to form a system.\nTypes: - Sequential composition: A → B → C - Parallel composition: Multiple modules running simultaneously - Conditional composition: Path selection based on conditions - Hierarchical composition: Nested modules\nRelated Chapters: Chapter 9, Chapter 15\n\n\n29.2.2 Constraint\nDefinition: A condition that limits system behavior or parameter values.\nPurpose: Ensures output validity and system stability.\nRelated Chapters: Chapter 10",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#d",
+    "href": "glossary.html#d",
+    "title": "29  Glossary",
+    "section": "29.3 D",
+    "text": "29.3 D\n\n29.3.1 Dependency\nDefinition: A relationship where one element requires another to be completed, available, or defined.\nTypes: - Sequential dependency: Steps must execute in order - Data dependency: Action requires specific data - State dependency: Object must be in a specific state - Conditional dependency: Execution depends on conditions\nRelated Chapters: Chapter 4",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#e",
+    "href": "glossary.html#e",
+    "title": "29  Glossary",
+    "section": "29.4 E",
+    "text": "29.4 E\n\n29.4.1 Entropy\nDefinition: The natural tendency of systems toward disorder.\nManifestations: Scattered information, inconsistent processes, degraded structure\nRelated Chapters: Chapter 24",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#f",
+    "href": "glossary.html#f",
+    "title": "29  Glossary",
+    "section": "29.5 F",
+    "text": "29.5 F\n\n29.5.1 Flow\nDefinition: The path of movement or transfer of elements within a system.\nTypes: - Information flow: Data transmission and transformation - Control flow: Execution logic paths - Resource flow: Value creation and transfer - Trust flow: Credibility establishment and maintenance - Decision flow: Choice and priority determination\nRelated Chapters: Chapter 4, Chapter 22",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#g",
+    "href": "glossary.html#g",
+    "title": "29  Glossary",
+    "section": "29.6 G",
+    "text": "29.6 G\n\n29.6.1 Generator\nDefinition: A system capable of producing multiple valid outputs.\nCharacteristics: - Accepts variable inputs - Maintains structural integrity - Defines an output space\nDistinction from System: A system describes how something works; a generator defines how outcomes are produced repeatedly\nRelated Chapters: Chapter 14",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#i",
+    "href": "glossary.html#i",
+    "title": "29  Glossary",
+    "section": "29.7 I",
+    "text": "29.7 I\n\n29.7.1 Instance\nDefinition: A specific example or case under specific conditions.\nCharacteristics: - Specific to particular context - Not reusable - Dependent on specific tools/inputs\nRelated Chapters: Chapter 2\n\n\n29.7.2 Invariant\nDefinition: A property of a system that remains stable under variation.\nTypes: - Structural invariants: Core components and relationships - Process invariants: Essential transformations - Constraint invariants: Conditions that must be satisfied - Interface invariants: How components interact\nRelated Chapters: Chapter 5",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#m",
+    "href": "glossary.html#m",
+    "title": "29  Glossary",
+    "section": "29.8 M",
+    "text": "29.8 M\n\n29.8.1 Meta-Modeling\nDefinition: The modeling of how models are constructed.\nCore Question: “How are systems constructed?” rather than “How does this system work?”\nPurpose: Transforms modeling from an intuitive skill into a repeatable structured process\nRelated Chapters: Chapter 1, Chapter 18\n\n\n29.8.2 Modeling\nDefinition: The process of representing a system, defining its components, and describing its behavior.\nRelated Chapters: Chapter 1\n\n\n29.8.3 Modularity\nDefinition: The decomposition of a system into parts that can be independently defined and combined.\nProperties of Good Modules: - Cohesion: All parts serve a single purpose - Isolation: Internal details hidden from outside - Interface clarity: Inputs and outputs explicitly defined\nRelated Chapters: Chapter 9",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#o",
+    "href": "glossary.html#o",
+    "title": "29  Glossary",
+    "section": "29.9 O",
+    "text": "29.9 O\n\n29.9.1 Object\nDefinition: An entity within a system, which can be physical, abstract, or composite.\nRelated Chapters: Chapter 3",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#p",
+    "href": "glossary.html#p",
+    "title": "29  Glossary",
+    "section": "29.10 P",
+    "text": "29.10 P\n\n29.10.1 Parameter\nDefinition: A variable that has been explicitly defined, constrained, and integrated into the system.\nTypes: - Input parameters: What enters the system - Structural parameters: How the system is organized - Behavioral parameters: How the system behaves - Constraint parameters: What limits are defined\nRelated Chapters: Chapter 10\n\n\n29.10.2 Pattern\nDefinition: A recurring structure observed across multiple instances.\nPurpose: The bridge between single examples and complete systems\nDistinction from Template: A pattern describes what is common; a template makes structure usable\nRelated Chapters: Chapter 6\n\n\n29.10.3 Personal Knowledge System (PKS)\nDefinition: A structured system that transforms information into usable knowledge.\nCore Components: Capture, Structure, Retrieve, Generate\nRelated Chapters: Chapter 23",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#r",
+    "href": "glossary.html#r",
+    "title": "29  Glossary",
+    "section": "29.11 R",
+    "text": "29.11 R\n\n29.11.1 Reusability\nDefinition: The ability of a system to be applied in different contexts, produce consistent results, and adapt through controlled variation.\nDesign Principles: - Separate structure from content - Expose parameters - Define interfaces\nRelated Chapters: Chapter 11",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#s",
+    "href": "glossary.html#s",
+    "title": "29  Glossary",
+    "section": "29.12 S",
+    "text": "29.12 S\n\n29.12.1 State\nDefinition: The condition or configuration in which an object exists.\nPurpose: Describes an object’s position within its lifecycle\nRelated Chapters: Chapter 3\n\n\n29.12.2 Structural Power\nDefinition: The ability to define systems, shape flows, and control constraints.\nMechanisms: Constraint, flow control, interface definition\nRelated Chapters: Chapter 25\n\n\n29.12.3 Structure\nDefinition: The organization and relationships that enable a system to produce reliable, repeatable results.\nDistinction from Content: Content varies; structure persists\nRelated Chapters: Throughout the book\n\n\n29.12.4 Structural Template\nDefinition: A predefined structure that preserves invariants, exposes variables, and supports repeated execution.\nCore Components: - Structure: Invariant organization - Slots: Variable placeholders - Rules: Constraints and relationships\nRelated Chapters: Chapter 8\n\n\n29.12.5 System\nDefinition: A structure that defines components, specifies relationships, controls variation, and produces consistent outcomes.\nFour Criteria of a System: 1. Structural definition 2. Parameterization 3. Dependency clarity 4. Reproducibility\nDistinction from Workflow: A workflow is a sequence of steps; a system is an outcome generator\nRelated Chapters: Chapter 12\n\n\n29.12.6 System of Systems\nDefinition: A composition where each component is itself a system capable of independent operation.\nCharacteristics: Autonomy, interaction, composition\nRelated Chapters: Chapter 19",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#v",
+    "href": "glossary.html#v",
+    "title": "29  Glossary",
+    "section": "29.13 V",
+    "text": "29.13 V\n\n29.13.1 Variable\nDefinition: An element that can change.\nRelationship to Invariants: Variables provide flexibility; invariants provide stability\nRelated Chapters: Chapter 5, Chapter 10",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#core-progression-chain",
+    "href": "glossary.html#core-progression-chain",
+    "title": "29  Glossary",
+    "section": "29.14 Core Progression Chain",
+    "text": "29.14 Core Progression Chain\nThe progression of core concepts throughout the book:\nInstance\n  ↓\nPattern\n  ↓\nTemplate\n  ↓\nSystem\n  ↓\nGenerator\n  ↓\nSystem of Systems\nRelated Chapters: Chapter 2, Chapter 6, Chapter 8, Chapter 12, Chapter 14, Chapter 19",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
+    ]
+  },
+  {
+    "objectID": "glossary.html#core-decomposition-framework",
+    "href": "glossary.html#core-decomposition-framework",
+    "title": "29  Glossary",
+    "section": "29.15 Core Decomposition Framework",
+    "text": "29.15 Core Decomposition Framework\nThe essential elements for system analysis:\nObjects — What exists\nStates — What conditions exist\nActions — What causes change\nParameters — What can vary\nFlow — How things progress\nDependencies — What constrains progress\nRelated Chapters: Chapter 3, Chapter 4",
+    "crumbs": [
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Glossary</span>"
     ]
   }
 ]
