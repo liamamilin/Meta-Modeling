@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>6&nbsp; Identifying Invariants – Meta_Modeling</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter6.html" rel="next">
+<link href="./chapter4.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter5.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Identifying Invariants</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Meta_Modeling</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">From Doing to Designing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What is Meta-Modeling?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Why Most People Only See Instances</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Decomposition: Objects / States / Actions</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Flow &amp; Dependency</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Identifying Invariants</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">From Instance to Pattern</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Abstraction vs Compression</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Structural Templates</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Parameterization</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modularity &amp; Composition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Reusability by Design</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">From Workflow to System</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Designing for Generativity</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">System as Generator</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Scaling Through Composition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Modeling the Modeling Process</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Meta-Model DSL</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Cross-Domain Transfer</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">System of Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">AI Workflows as Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Content Generation Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Business Process Modeling</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Personal Knowledge Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Anti-Entropy Thinking</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Power Comes from Structure</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter26.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Designing Your Own Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter27.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Final Chapter — You Are a System Designer</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-problem-of-variability" id="toc-the-problem-of-variability" class="nav-link active" data-scroll-target="#the-problem-of-variability"><span class="header-section-number">6.1</span> The Problem of Variability</a></li>
+  <li><a href="#what-is-an-invariant" id="toc-what-is-an-invariant" class="nav-link" data-scroll-target="#what-is-an-invariant"><span class="header-section-number">6.2</span> What Is an Invariant?</a></li>
+  <li><a href="#invariants-vs-variables" id="toc-invariants-vs-variables" class="nav-link" data-scroll-target="#invariants-vs-variables"><span class="header-section-number">6.3</span> Invariants vs Variables</a></li>
+  <li><a href="#where-invariants-exist" id="toc-where-invariants-exist" class="nav-link" data-scroll-target="#where-invariants-exist"><span class="header-section-number">6.4</span> Where Invariants Exist</a>
+  <ul class="collapse">
+  <li><a href="#structural-invariants" id="toc-structural-invariants" class="nav-link" data-scroll-target="#structural-invariants"><span class="header-section-number">6.4.1</span> Structural Invariants</a></li>
+  <li><a href="#process-invariants" id="toc-process-invariants" class="nav-link" data-scroll-target="#process-invariants"><span class="header-section-number">6.4.2</span> Process Invariants</a></li>
+  <li><a href="#constraint-invariants" id="toc-constraint-invariants" class="nav-link" data-scroll-target="#constraint-invariants"><span class="header-section-number">6.4.3</span> Constraint Invariants</a></li>
+  <li><a href="#interface-invariants" id="toc-interface-invariants" class="nav-link" data-scroll-target="#interface-invariants"><span class="header-section-number">6.4.4</span> Interface Invariants</a></li>
+  </ul></li>
+  <li><a href="#the-role-of-invariants" id="toc-the-role-of-invariants" class="nav-link" data-scroll-target="#the-role-of-invariants"><span class="header-section-number">6.5</span> The Role of Invariants</a>
+  <ul class="collapse">
+  <li><a href="#stability" id="toc-stability" class="nav-link" data-scroll-target="#stability"><span class="header-section-number">6.5.1</span> 1. Stability</a></li>
+  <li><a href="#reusability" id="toc-reusability" class="nav-link" data-scroll-target="#reusability"><span class="header-section-number">6.5.2</span> 2. Reusability</a></li>
+  <li><a href="#composability" id="toc-composability" class="nav-link" data-scroll-target="#composability"><span class="header-section-number">6.5.3</span> 3. Composability</a></li>
+  </ul></li>
+  <li><a href="#skeleton-vs-content" id="toc-skeleton-vs-content" class="nav-link" data-scroll-target="#skeleton-vs-content"><span class="header-section-number">6.6</span> Skeleton vs Content</a></li>
+  <li><a href="#why-most-people-confuse-the-two" id="toc-why-most-people-confuse-the-two" class="nav-link" data-scroll-target="#why-most-people-confuse-the-two"><span class="header-section-number">6.7</span> Why Most People Confuse the Two</a></li>
+  <li><a href="#extracting-the-skeleton" id="toc-extracting-the-skeleton" class="nav-link" data-scroll-target="#extracting-the-skeleton"><span class="header-section-number">6.8</span> Extracting the Skeleton</a></li>
+  <li><a href="#example-content-generation" id="toc-example-content-generation" class="nav-link" data-scroll-target="#example-content-generation"><span class="header-section-number">6.9</span> Example: Content Generation</a>
+  <ul class="collapse">
+  <li><a href="#content-level-view" id="toc-content-level-view" class="nav-link" data-scroll-target="#content-level-view"><span class="header-section-number">6.9.1</span> Content-Level View</a></li>
+  <li><a href="#structural-view" id="toc-structural-view" class="nav-link" data-scroll-target="#structural-view"><span class="header-section-number">6.9.2</span> Structural View</a></li>
+  </ul></li>
+  <li><a href="#designing-with-invariants" id="toc-designing-with-invariants" class="nav-link" data-scroll-target="#designing-with-invariants"><span class="header-section-number">6.10</span> Designing with Invariants</a></li>
+  <li><a href="#invariants-as-boundaries" id="toc-invariants-as-boundaries" class="nav-link" data-scroll-target="#invariants-as-boundaries"><span class="header-section-number">6.11</span> Invariants as Boundaries</a></li>
+  <li><a href="#why-this-matters" id="toc-why-this-matters" class="nav-link" data-scroll-target="#why-this-matters"><span class="header-section-number">6.12</span> Why This Matters</a></li>
+  <li><a href="#closing-line" id="toc-closing-line" class="nav-link" data-scroll-target="#closing-line"><span class="header-section-number">6.13</span> Closing Line</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Identifying Invariants</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-problem-of-variability" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="the-problem-of-variability"><span class="header-section-number">6.1</span> The Problem of Variability</h2>
+<p>In any real system, many things change.</p>
+<ul>
+<li>inputs vary</li>
+<li>tools evolve</li>
+<li>contexts shift</li>
+<li>outputs differ</li>
+</ul>
+<p>A content system might handle topics ranging from productivity to machine learning. A software system might run on different platforms and interact with different databases. A business process might adapt to different markets and regulatory environments.</p>
+<p>If everything appears to change, then nothing can be stabilized. Without stability, you cannot build reliable systems. You cannot predict what will happen. You cannot ensure consistent outcomes.</p>
+<p>Without stability:</p>
+<ul>
+<li>systems cannot be reused,</li>
+<li>processes cannot be trusted,</li>
+<li>outcomes cannot be controlled.</li>
+</ul>
+<p>To build reliable systems, we must identify what does not change.</p>
+<blockquote class="blockquote">
+<p><strong>This is the role of invariants.</strong></p>
+</blockquote>
+<p>In a world of constant change, invariants provide the anchor points that make systems possible.</p>
+</section>
+<section id="what-is-an-invariant" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="what-is-an-invariant"><span class="header-section-number">6.2</span> What Is an Invariant?</h2>
+<p>An invariant is a property of a system that remains stable under variation.</p>
+<p>It does not depend on:</p>
+<ul>
+<li>specific inputs,</li>
+<li>specific tools,</li>
+<li>specific instances.</li>
+</ul>
+<p>An invariant persists across:</p>
+<ul>
+<li>different contexts,</li>
+<li>different executions,</li>
+<li>different implementations.</li>
+</ul>
+<p>No matter what changes—no matter what input you provide, what tool you use, what context you operate in—the invariant remains true.</p>
+<p>An invariant answers:</p>
+<blockquote class="blockquote">
+<p>What must remain true for this system to function?</p>
+</blockquote>
+<p>Invariants are the non-negotiable requirements. They are the things that cannot change without breaking the system.</p>
+</section>
+<section id="invariants-vs-variables" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="invariants-vs-variables"><span class="header-section-number">6.3</span> Invariants vs Variables</h2>
+<p>Every system contains both:</p>
+<pre><code>Invariant — what remains fixed
+Variable  — what can change</code></pre>
+<p>Variables allow flexibility. They enable the system to adapt to different contexts, handle different inputs, and produce different outputs. Without variables, a system would be rigid—capable of doing only one thing in only one way.</p>
+<p>Invariants provide stability. They define what must remain constant for the system to work. Without invariants, a system would be unstable—losing its essential nature as it adapts.</p>
+<p>If everything is variable:</p>
+<ul>
+<li>the system becomes unpredictable.</li>
+</ul>
+<p>If everything is invariant:</p>
+<ul>
+<li>the system becomes rigid.</li>
+</ul>
+<p>A well-designed system balances both. It has invariants that define its essential structure and variables that enable flexibility.</p>
+</section>
+<section id="where-invariants-exist" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="where-invariants-exist"><span class="header-section-number">6.4</span> Where Invariants Exist</h2>
+<p>Invariants can appear at multiple levels.</p>
+<section id="structural-invariants" class="level3" data-number="6.4.1">
+<h3 data-number="6.4.1" class="anchored" data-anchor-id="structural-invariants"><span class="header-section-number">6.4.1</span> Structural Invariants</h3>
+<p>The core components and their relationships.</p>
+<p>Example:</p>
+<ul>
+<li>Topic → Outline → Draft → Final Content</li>
+</ul>
+<p>This structure remains even if:</p>
+<ul>
+<li>the topic changes,</li>
+<li>the style changes,</li>
+<li>the tool changes.</li>
+</ul>
+<p>The invariant is not the specific topic or the specific style, but the structural relationship: ideas must be structured before they can be expanded, and drafts must be refined before publication.</p>
+</section>
+<section id="process-invariants" class="level3" data-number="6.4.2">
+<h3 data-number="6.4.2" class="anchored" data-anchor-id="process-invariants"><span class="header-section-number">6.4.2</span> Process Invariants</h3>
+<p>The essential transformations.</p>
+<p>Example:</p>
+<ul>
+<li>idea must be structured before it is expanded</li>
+<li>raw content must be refined before publication</li>
+</ul>
+<p>These invariants define what must happen, regardless of how it happens. The specific methods may vary, but the essential transformations remain.</p>
+</section>
+<section id="constraint-invariants" class="level3" data-number="6.4.3">
+<h3 data-number="6.4.3" class="anchored" data-anchor-id="constraint-invariants"><span class="header-section-number">6.4.3</span> Constraint Invariants</h3>
+<p>Conditions that must be satisfied.</p>
+<p>Example:</p>
+<ul>
+<li>input must exist before processing</li>
+<li>output must meet a minimum quality</li>
+</ul>
+<p>These invariants define the boundary conditions of the system. The system cannot function if these constraints are violated.</p>
+</section>
+<section id="interface-invariants" class="level3" data-number="6.4.4">
+<h3 data-number="6.4.4" class="anchored" data-anchor-id="interface-invariants"><span class="header-section-number">6.4.4</span> Interface Invariants</h3>
+<p>How components interact.</p>
+<p>Example:</p>
+<ul>
+<li>input/output formats</li>
+<li>expected parameters</li>
+</ul>
+<p>These invariants define the contracts between components. They ensure that different parts of the system can work together reliably.</p>
+<p>These invariants define the system’s identity. They are what make the system what it is, even as everything else around it changes.</p>
+</section>
+</section>
+<section id="the-role-of-invariants" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="the-role-of-invariants"><span class="header-section-number">6.5</span> The Role of Invariants</h2>
+<p>Invariants serve three functions:</p>
+<section id="stability" class="level3" data-number="6.5.1">
+<h3 data-number="6.5.1" class="anchored" data-anchor-id="stability"><span class="header-section-number">6.5.1</span> 1. Stability</h3>
+<p>They ensure the system behaves consistently.</p>
+<p>Even as inputs change and contexts shift, the invariants remain true. This consistency makes the system predictable and reliable.</p>
+</section>
+<section id="reusability" class="level3" data-number="6.5.2">
+<h3 data-number="6.5.2" class="anchored" data-anchor-id="reusability"><span class="header-section-number">6.5.2</span> 2. Reusability</h3>
+<p>They allow the same structure to be applied in new contexts.</p>
+<p>Because the invariants don’t depend on specific details, they can be transferred to new situations. The same structural principles that work in one domain can work in another.</p>
+</section>
+<section id="composability" class="level3" data-number="6.5.3">
+<h3 data-number="6.5.3" class="anchored" data-anchor-id="composability"><span class="header-section-number">6.5.3</span> 3. Composability</h3>
+<p>They make it possible to connect systems together.</p>
+<p>When systems have well-defined invariants, you can connect them reliably. You know what will remain constant, so you can design interfaces that work across systems.</p>
+<p>Without invariants, systems dissolve into ad hoc processes. They become collections of unrelated actions rather than coherent structures.</p>
+</section>
+</section>
+<section id="skeleton-vs-content" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="skeleton-vs-content"><span class="header-section-number">6.6</span> Skeleton vs Content</h2>
+<p>The distinction between invariants and variables can be expressed as:</p>
+<pre><code>Skeleton — invariant structure
+Content  — variable elements</code></pre>
+<p>The skeleton defines:</p>
+<ul>
+<li>how the system is organized,</li>
+<li>how elements relate,</li>
+<li>how processes unfold.</li>
+</ul>
+<p>The skeleton is the structure that persists across all instances of the system.</p>
+<p>Content fills the structure.</p>
+<p>It includes:</p>
+<ul>
+<li>specific data,</li>
+<li>specific inputs,</li>
+<li>specific outputs.</li>
+</ul>
+<p>The content is what varies—what makes each instance of the system unique.</p>
+<p>The same skeleton can support many different contents. A single structure can produce a variety of outputs as the content changes.</p>
+</section>
+<section id="why-most-people-confuse-the-two" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="why-most-people-confuse-the-two"><span class="header-section-number">6.7</span> Why Most People Confuse the Two</h2>
+<p>Most people focus on content.</p>
+<p>They see:</p>
+<ul>
+<li>specific prompts,</li>
+<li>specific tools,</li>
+<li>specific examples.</li>
+</ul>
+<p>Because content is:</p>
+<ul>
+<li>visible,</li>
+<li>concrete,</li>
+<li>immediately actionable.</li>
+</ul>
+<p>You can see the words in a prompt. You can touch the tools. You can observe the examples. Content is immediately accessible.</p>
+<p>But content is unstable.</p>
+<p>It changes with:</p>
+<ul>
+<li>context,</li>
+<li>domain,</li>
+<li>technology.</li>
+</ul>
+<p>A prompt that works today may not work tomorrow. A tool that is popular now may be obsolete next year. An example that fits one situation may not fit another.</p>
+<p>Structure is less visible.</p>
+<p>But it is what enables:</p>
+<ul>
+<li>reuse,</li>
+<li>transfer,</li>
+<li>scaling.</li>
+</ul>
+<p>You cannot see structure directly, but it is what makes content meaningful and adaptable. Without structure, content is just disconnected artifacts.</p>
+<p>Confusing content for structure leads to fragile systems. You build systems that work only in specific contexts, with specific tools, for specific inputs. You cannot adapt them because you never identified the structural invariants.</p>
+</section>
+<section id="extracting-the-skeleton" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="extracting-the-skeleton"><span class="header-section-number">6.8</span> Extracting the Skeleton</h2>
+<p>To identify invariants, remove the content.</p>
+<p>Ask:</p>
+<ul>
+<li>If I change the input, does this still hold?</li>
+<li>If I change the tool, does this still apply?</li>
+<li>If I change the domain, does this remain valid?</li>
+</ul>
+<p>What remains after removing specifics is the skeleton.</p>
+<p>This process can be described as:</p>
+<pre><code>Instance → Remove specifics → Identify invariants → Form skeleton</code></pre>
+<p>Start with a specific instance—a prompt, a workflow, an example. Remove the specific details—the topic, the tool, the domain. Identify what remains—the patterns, the relationships, the constraints. This remainder is the skeleton—the invariant structure.</p>
+</section>
+<section id="example-content-generation" class="level2" data-number="6.9">
+<h2 data-number="6.9" class="anchored" data-anchor-id="example-content-generation"><span class="header-section-number">6.9</span> Example: Content Generation</h2>
+<section id="content-level-view" class="level3" data-number="6.9.1">
+<h3 data-number="6.9.1" class="anchored" data-anchor-id="content-level-view"><span class="header-section-number">6.9.1</span> Content-Level View</h3>
+<pre><code>Write a blog post about productivity using a friendly tone.</code></pre>
+<p>This is specific:</p>
+<ul>
+<li>topic: productivity</li>
+<li>tone: friendly</li>
+</ul>
+<p>This is content. It works for generating a blog post about productivity in a friendly tone.</p>
+</section>
+<section id="structural-view" class="level3" data-number="6.9.2">
+<h3 data-number="6.9.2" class="anchored" data-anchor-id="structural-view"><span class="header-section-number">6.9.2</span> Structural View</h3>
+<pre><code>Input:
+  - Topic
+  - Tone
+  - Audience
+
+Process:
+  - Structure ideas
+  - Expand into draft
+  - Refine
+
+Output:
+  - Final content</code></pre>
+<p>Here:</p>
+<ul>
+<li>structure is invariant</li>
+<li>topic, tone, and audience are variables</li>
+</ul>
+<p>The skeleton—the invariant structure—is: inputs (topic, tone, audience) are processed through structure, expansion, and refinement to produce content. This structure applies regardless of what specific topic, tone, or audience you choose.</p>
+<p>The system remains valid even if:</p>
+<ul>
+<li>the topic changes,</li>
+<li>the tone changes,</li>
+<li>the domain changes.</li>
+</ul>
+</section>
+</section>
+<section id="designing-with-invariants" class="level2" data-number="6.10">
+<h2 data-number="6.10" class="anchored" data-anchor-id="designing-with-invariants"><span class="header-section-number">6.10</span> Designing with Invariants</h2>
+<p>When building systems, start with invariants.</p>
+<p>Define:</p>
+<ul>
+<li>what must always exist,</li>
+<li>what must always happen,</li>
+<li>what must always be true.</li>
+</ul>
+<p>First establish the skeleton—the essential structure. What components must the system have? What transformations must occur? What constraints must be satisfied?</p>
+<p>Then introduce variables:</p>
+<ul>
+<li>what can change,</li>
+<li>what can be parameterized,</li>
+<li>what can be customized.</li>
+</ul>
+<p>Once the invariants are established, add the flexibility needed for the system to operate in different contexts.</p>
+<p>This order is critical.</p>
+<p>If variables are defined first, the system becomes unstable. You’re building a system around flexible elements before establishing what must remain constant. The result is a system that can do many things but doesn’t do anything reliably.</p>
+<p>If invariants are defined first, the system is stable. You’re building a system around essential structure, then adding flexibility where needed. The result is a system that does something reliably and can adapt where appropriate.</p>
+</section>
+<section id="invariants-as-boundaries" class="level2" data-number="6.11">
+<h2 data-number="6.11" class="anchored" data-anchor-id="invariants-as-boundaries"><span class="header-section-number">6.11</span> Invariants as Boundaries</h2>
+<p>Invariants also define boundaries.</p>
+<p>They determine:</p>
+<ul>
+<li>what belongs to the system,</li>
+<li>what lies outside it.</li>
+</ul>
+<p>The invariants define the system’s identity. Anything that violates an invariant is either:</p>
+<ul>
+<li>an error, or</li>
+<li>a different system.</li>
+</ul>
+<p>If a system requires that inputs exist before processing, and you try to process without inputs, that’s an error—it violates the invariant.</p>
+<p>If a system requires that content be structured before expansion, and you try to expand without structure, you’re not using the same system—you’re using a different process that doesn’t respect the invariant.</p>
+<p>This provides clarity. Without boundaries, systems blur and lose coherence. You don’t know where one system ends and another begins.</p>
+</section>
+<section id="why-this-matters" class="level2" data-number="6.12">
+<h2 data-number="6.12" class="anchored" data-anchor-id="why-this-matters"><span class="header-section-number">6.12</span> Why This Matters</h2>
+<p>Without identifying invariants:</p>
+<ul>
+<li>systems cannot be generalized,</li>
+<li>knowledge cannot be transferred,</li>
+<li>processes cannot be standardized.</li>
+</ul>
+<p>You’re stuck with specific instances that work in specific contexts. You cannot apply what you’ve learned to new situations.</p>
+<p>With invariants:</p>
+<ul>
+<li>systems become stable,</li>
+<li>structures become reusable,</li>
+<li>complexity becomes manageable.</li>
+</ul>
+<p>You can build systems that work reliably and adapt to new contexts. You can transfer knowledge across domains. You can manage complexity by focusing on what must remain constant.</p>
+<p>Most importantly:</p>
+<blockquote class="blockquote">
+<p>You gain the ability to separate what changes from what must remain.</p>
+</blockquote>
+<p>This ability—to distinguish between invariants and variables—is the foundation of effective system design. It allows you to build systems that are both stable and flexible, reliable and adaptable.</p>
+</section>
+<section id="closing-line" class="level2" data-number="6.13">
+<h2 data-number="6.13" class="anchored" data-anchor-id="closing-line"><span class="header-section-number">6.13</span> Closing Line</h2>
+<blockquote class="blockquote">
+<p><strong>Content changes.</strong> <strong>Structure persists.</strong> <strong>Those who see the difference can build systems that endure.</strong></p>
+</blockquote>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter4.html" class="pagination-link" aria-label="Flow &amp; Dependency">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Flow &amp; Dependency</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter6.html" class="pagination-link" aria-label="From Instance to Pattern">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">From Instance to Pattern</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

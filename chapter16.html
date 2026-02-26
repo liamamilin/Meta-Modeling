@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; Modeling the Modeling Process – Meta_Modeling</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter17.html" rel="next">
+<link href="./chapter15.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter16.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Modeling the Modeling Process</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Meta_Modeling</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">From Doing to Designing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">What is Meta-Modeling?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Why Most People Only See Instances</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Decomposition: Objects / States / Actions</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Flow &amp; Dependency</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Identifying Invariants</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">From Instance to Pattern</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Abstraction vs Compression</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Structural Templates</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Parameterization</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modularity &amp; Composition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Reusability by Design</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">From Workflow to System</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Designing for Generativity</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">System as Generator</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Scaling Through Composition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter16.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Modeling the Modeling Process</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Meta-Model DSL</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Cross-Domain Transfer</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">System of Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">AI Workflows as Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Content Generation Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Business Process Modeling</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Personal Knowledge Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Anti-Entropy Thinking</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Power Comes from Structure</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter26.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Designing Your Own Systems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter27.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Final Chapter — You Are a System Designer</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#from-modeling-to-meta-modeling" id="toc-from-modeling-to-meta-modeling" class="nav-link active" data-scroll-target="#from-modeling-to-meta-modeling"><span class="header-section-number">17.1</span> From Modeling to Meta-Modeling</a></li>
+  <li><a href="#why-model-the-modeling-process" id="toc-why-model-the-modeling-process" class="nav-link" data-scroll-target="#why-model-the-modeling-process"><span class="header-section-number">17.2</span> Why Model the Modeling Process?</a></li>
+  <li><a href="#what-is-the-modeling-process" id="toc-what-is-the-modeling-process" class="nav-link" data-scroll-target="#what-is-the-modeling-process"><span class="header-section-number">17.3</span> What Is the Modeling Process?</a></li>
+  <li><a href="#the-meta-level-shift" id="toc-the-meta-level-shift" class="nav-link" data-scroll-target="#the-meta-level-shift"><span class="header-section-number">17.4</span> The Meta-Level Shift</a></li>
+  <li><a href="#the-modeling-pipeline" id="toc-the-modeling-pipeline" class="nav-link" data-scroll-target="#the-modeling-pipeline"><span class="header-section-number">17.5</span> The Modeling Pipeline</a>
+  <ul class="collapse">
+  <li><a href="#observation" id="toc-observation" class="nav-link" data-scroll-target="#observation"><span class="header-section-number">17.5.1</span> 1. Observation</a></li>
+  <li><a href="#decomposition" id="toc-decomposition" class="nav-link" data-scroll-target="#decomposition"><span class="header-section-number">17.5.2</span> 2. Decomposition</a></li>
+  <li><a href="#abstraction" id="toc-abstraction" class="nav-link" data-scroll-target="#abstraction"><span class="header-section-number">17.5.3</span> 3. Abstraction</a></li>
+  <li><a href="#structuring" id="toc-structuring" class="nav-link" data-scroll-target="#structuring"><span class="header-section-number">17.5.4</span> 4. Structuring</a></li>
+  <li><a href="#parameterization" id="toc-parameterization" class="nav-link" data-scroll-target="#parameterization"><span class="header-section-number">17.5.5</span> 5. Parameterization</a></li>
+  <li><a href="#composition" id="toc-composition" class="nav-link" data-scroll-target="#composition"><span class="header-section-number">17.5.6</span> 6. Composition</a></li>
+  <li><a href="#validation" id="toc-validation" class="nav-link" data-scroll-target="#validation"><span class="header-section-number">17.5.7</span> 7. Validation</a></li>
+  </ul></li>
+  <li><a href="#modeling-as-transformation-layers" id="toc-modeling-as-transformation-layers" class="nav-link" data-scroll-target="#modeling-as-transformation-layers"><span class="header-section-number">17.6</span> Modeling as Transformation Layers</a></li>
+  <li><a href="#invariants-of-the-modeling-process" id="toc-invariants-of-the-modeling-process" class="nav-link" data-scroll-target="#invariants-of-the-modeling-process"><span class="header-section-number">17.7</span> Invariants of the Modeling Process</a></li>
+  <li><a href="#modeling-as-iteration" id="toc-modeling-as-iteration" class="nav-link" data-scroll-target="#modeling-as-iteration"><span class="header-section-number">17.8</span> Modeling as Iteration</a></li>
+  <li><a href="#failure-modes" id="toc-failure-modes" class="nav-link" data-scroll-target="#failure-modes"><span class="header-section-number">17.9</span> Failure Modes</a>
+  <ul class="collapse">
+  <li><a href="#structure-is-not-extracted" id="toc-structure-is-not-extracted" class="nav-link" data-scroll-target="#structure-is-not-extracted"><span class="header-section-number">17.9.1</span> Structure Is Not Extracted</a></li>
+  <li><a href="#abstraction-is-incomplete" id="toc-abstraction-is-incomplete" class="nav-link" data-scroll-target="#abstraction-is-incomplete"><span class="header-section-number">17.9.2</span> Abstraction Is Incomplete</a></li>
+  <li><a href="#parameters-are-undefined" id="toc-parameters-are-undefined" class="nav-link" data-scroll-target="#parameters-are-undefined"><span class="header-section-number">17.9.3</span> Parameters Are Undefined</a></li>
+  <li><a href="#validation-is-skipped" id="toc-validation-is-skipped" class="nav-link" data-scroll-target="#validation-is-skipped"><span class="header-section-number">17.9.4</span> Validation Is Skipped</a></li>
+  </ul></li>
+  <li><a href="#from-skill-to-system" id="toc-from-skill-to-system" class="nav-link" data-scroll-target="#from-skill-to-system"><span class="header-section-number">17.10</span> From Skill to System</a></li>
+  <li><a href="#meta-model-of-modeling" id="toc-meta-model-of-modeling" class="nav-link" data-scroll-target="#meta-model-of-modeling"><span class="header-section-number">17.11</span> Meta-Model of Modeling</a></li>
+  <li><a href="#why-this-matters" id="toc-why-this-matters" class="nav-link" data-scroll-target="#why-this-matters"><span class="header-section-number">17.12</span> Why This Matters</a></li>
+  <li><a href="#closing-line" id="toc-closing-line" class="nav-link" data-scroll-target="#closing-line"><span class="header-section-number">17.13</span> Closing Line</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Modeling the Modeling Process</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="from-modeling-to-meta-modeling" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="from-modeling-to-meta-modeling"><span class="header-section-number">17.1</span> From Modeling to Meta-Modeling</h2>
+<p>Up to this point, we have focused on:</p>
+<ul>
+<li>decomposing systems,</li>
+<li>identifying structure,</li>
+<li>designing parameters,</li>
+<li>enabling composition.</li>
+</ul>
+<p>These activities belong to modeling.</p>
+<p>They describe how systems are constructed within a domain.</p>
+<p>But a deeper question remains:</p>
+<blockquote class="blockquote">
+<p><strong>Can the process of modeling itself be modeled?</strong></p>
+</blockquote>
+<p>If the answer is yes, then modeling is no longer:</p>
+<ul>
+<li>an intuitive skill,</li>
+<li>a domain-specific craft,</li>
+</ul>
+<p>but:</p>
+<blockquote class="blockquote">
+<p>a structured, repeatable process.</p>
+</blockquote>
+<p>This is the foundation of meta-modeling.</p>
+</section>
+<section id="why-model-the-modeling-process" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="why-model-the-modeling-process"><span class="header-section-number">17.2</span> Why Model the Modeling Process?</h2>
+<p>Without modeling the process itself:</p>
+<ul>
+<li>modeling remains inconsistent,</li>
+<li>results depend on intuition,</li>
+<li>knowledge cannot be transferred.</li>
+</ul>
+<p>Each new system requires:</p>
+<ul>
+<li>rediscovery,</li>
+<li>trial and error,</li>
+<li>ad hoc reasoning.</li>
+</ul>
+<p>By modeling the modeling process:</p>
+<ul>
+<li>structure becomes explicit,</li>
+<li>steps become repeatable,</li>
+<li>capability becomes transferable.</li>
+</ul>
+<p>The goal is:</p>
+<blockquote class="blockquote">
+<p>to turn modeling into a system.</p>
+</blockquote>
+</section>
+<section id="what-is-the-modeling-process" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="what-is-the-modeling-process"><span class="header-section-number">17.3</span> What Is the Modeling Process?</h2>
+<p>At its core, modeling is a transformation:</p>
+<pre><code>Unstructured Reality → Structured Representation</code></pre>
+<p>This transformation involves:</p>
+<ul>
+<li>selecting what matters,</li>
+<li>defining relationships,</li>
+<li>constructing a system.</li>
+</ul>
+<p>The modeling process is not about creating content.</p>
+<p>It is about:</p>
+<blockquote class="blockquote">
+<p>extracting and formalizing structure.</p>
+</blockquote>
+</section>
+<section id="the-meta-level-shift" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="the-meta-level-shift"><span class="header-section-number">17.4</span> The Meta-Level Shift</h2>
+<p>At the modeling level, the question is:</p>
+<blockquote class="blockquote">
+<p>What is the structure of this system?</p>
+</blockquote>
+<p>At the meta-modeling level, the question becomes:</p>
+<blockquote class="blockquote">
+<p>What is the structure of the process that identifies structure?</p>
+</blockquote>
+<p>This shift changes the object of attention:</p>
+<pre><code>System → Modeling Process → Meta-Model</code></pre>
+<p>You are no longer modeling systems.</p>
+<p>You are modeling:</p>
+<blockquote class="blockquote">
+<p>how systems are modeled.</p>
+</blockquote>
+</section>
+<section id="the-modeling-pipeline" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="the-modeling-pipeline"><span class="header-section-number">17.5</span> The Modeling Pipeline</h2>
+<p>The modeling process can be expressed as a pipeline:</p>
+<pre><code>1. Observation
+2. Decomposition
+3. Abstraction
+4. Structuring
+5. Parameterization
+6. Composition
+7. Validation</code></pre>
+<p>Each stage transforms the representation.</p>
+<section id="observation" class="level3" data-number="17.5.1">
+<h3 data-number="17.5.1" class="anchored" data-anchor-id="observation"><span class="header-section-number">17.5.1</span> 1. Observation</h3>
+<p>Identify:</p>
+<ul>
+<li>the domain,</li>
+<li>the context,</li>
+<li>the relevant elements.</li>
+</ul>
+</section>
+<section id="decomposition" class="level3" data-number="17.5.2">
+<h3 data-number="17.5.2" class="anchored" data-anchor-id="decomposition"><span class="header-section-number">17.5.2</span> 2. Decomposition</h3>
+<p>Break down into:</p>
+<ul>
+<li>objects,</li>
+<li>states,</li>
+<li>actions.</li>
+</ul>
+</section>
+<section id="abstraction" class="level3" data-number="17.5.3">
+<h3 data-number="17.5.3" class="anchored" data-anchor-id="abstraction"><span class="header-section-number">17.5.3</span> 3. Abstraction</h3>
+<p>Remove:</p>
+<ul>
+<li>domain-specific details,</li>
+<li>surface-level variation.</li>
+</ul>
+<p>Preserve:</p>
+<ul>
+<li>structure,</li>
+<li>relationships.</li>
+</ul>
+</section>
+<section id="structuring" class="level3" data-number="17.5.4">
+<h3 data-number="17.5.4" class="anchored" data-anchor-id="structuring"><span class="header-section-number">17.5.4</span> 4. Structuring</h3>
+<p>Define:</p>
+<ul>
+<li>flow,</li>
+<li>dependencies,</li>
+<li>organization.</li>
+</ul>
+</section>
+<section id="parameterization" class="level3" data-number="17.5.5">
+<h3 data-number="17.5.5" class="anchored" data-anchor-id="parameterization"><span class="header-section-number">17.5.5</span> 5. Parameterization</h3>
+<p>Identify:</p>
+<ul>
+<li>variables,</li>
+<li>controllable inputs,</li>
+<li>constraints.</li>
+</ul>
+</section>
+<section id="composition" class="level3" data-number="17.5.6">
+<h3 data-number="17.5.6" class="anchored" data-anchor-id="composition"><span class="header-section-number">17.5.6</span> 6. Composition</h3>
+<p>Assemble:</p>
+<ul>
+<li>modules,</li>
+<li>interactions,</li>
+<li>system architecture.</li>
+</ul>
+</section>
+<section id="validation" class="level3" data-number="17.5.7">
+<h3 data-number="17.5.7" class="anchored" data-anchor-id="validation"><span class="header-section-number">17.5.7</span> 7. Validation</h3>
+<p>Test:</p>
+<ul>
+<li>consistency,</li>
+<li>reproducibility,</li>
+<li>adaptability.</li>
+</ul>
+</section>
+</section>
+<section id="modeling-as-transformation-layers" class="level2" data-number="17.6">
+<h2 data-number="17.6" class="anchored" data-anchor-id="modeling-as-transformation-layers"><span class="header-section-number">17.6</span> Modeling as Transformation Layers</h2>
+<p>Each stage in the pipeline represents a transformation.</p>
+<pre><code>Reality
+→ Elements (Objects / States / Actions)
+→ Structure (Flow / Dependencies)
+→ Abstract Model
+→ Parameterized System
+→ Composable System
+→ Validated System</code></pre>
+<p>Each layer adds clarity and control.</p>
+</section>
+<section id="invariants-of-the-modeling-process" class="level2" data-number="17.7">
+<h2 data-number="17.7" class="anchored" data-anchor-id="invariants-of-the-modeling-process"><span class="header-section-number">17.7</span> Invariants of the Modeling Process</h2>
+<p>The modeling process itself has invariants.</p>
+<p>These include:</p>
+<ul>
+<li>decomposition into elements,</li>
+<li>identification of structure,</li>
+<li>separation of invariants and variables,</li>
+<li>explicit parameterization.</li>
+</ul>
+<p>These invariants define:</p>
+<blockquote class="blockquote">
+<p>how modeling should be performed.</p>
+</blockquote>
+<p>They are independent of domain.</p>
+</section>
+<section id="modeling-as-iteration" class="level2" data-number="17.8">
+<h2 data-number="17.8" class="anchored" data-anchor-id="modeling-as-iteration"><span class="header-section-number">17.8</span> Modeling as Iteration</h2>
+<p>Modeling is not a single pass.</p>
+<p>It is iterative.</p>
+<p>Each iteration:</p>
+<ul>
+<li>refines structure,</li>
+<li>clarifies parameters,</li>
+<li>improves consistency.</li>
+</ul>
+<p>The process is:</p>
+<pre><code>Model → Test → Refine → Repeat</code></pre>
+<p>Over time, the model becomes:</p>
+<ul>
+<li>more stable,</li>
+<li>more reusable,</li>
+<li>more accurate.</li>
+</ul>
+</section>
+<section id="failure-modes" class="level2" data-number="17.9">
+<h2 data-number="17.9" class="anchored" data-anchor-id="failure-modes"><span class="header-section-number">17.9</span> Failure Modes</h2>
+<p>Modeling fails when:</p>
+<section id="structure-is-not-extracted" class="level3" data-number="17.9.1">
+<h3 data-number="17.9.1" class="anchored" data-anchor-id="structure-is-not-extracted"><span class="header-section-number">17.9.1</span> Structure Is Not Extracted</h3>
+<ul>
+<li>results remain instance-based</li>
+</ul>
+</section>
+<section id="abstraction-is-incomplete" class="level3" data-number="17.9.2">
+<h3 data-number="17.9.2" class="anchored" data-anchor-id="abstraction-is-incomplete"><span class="header-section-number">17.9.2</span> Abstraction Is Incomplete</h3>
+<ul>
+<li>models remain domain-bound</li>
+</ul>
+</section>
+<section id="parameters-are-undefined" class="level3" data-number="17.9.3">
+<h3 data-number="17.9.3" class="anchored" data-anchor-id="parameters-are-undefined"><span class="header-section-number">17.9.3</span> Parameters Are Undefined</h3>
+<ul>
+<li>variation is uncontrolled</li>
+</ul>
+</section>
+<section id="validation-is-skipped" class="level3" data-number="17.9.4">
+<h3 data-number="17.9.4" class="anchored" data-anchor-id="validation-is-skipped"><span class="header-section-number">17.9.4</span> Validation Is Skipped</h3>
+<ul>
+<li>systems fail under real conditions</li>
+</ul>
+<p>Each failure reflects a break in the modeling process.</p>
+</section>
+</section>
+<section id="from-skill-to-system" class="level2" data-number="17.10">
+<h2 data-number="17.10" class="anchored" data-anchor-id="from-skill-to-system"><span class="header-section-number">17.10</span> From Skill to System</h2>
+<p>When the modeling process is defined:</p>
+<ul>
+<li>it can be taught,</li>
+<li>it can be replicated,</li>
+<li>it can be improved.</li>
+</ul>
+<p>Modeling becomes:</p>
+<ul>
+<li>systematic,</li>
+<li>consistent,</li>
+<li>scalable.</li>
+</ul>
+<p>This transforms modeling from:</p>
+<ul>
+<li>a personal skill</li>
+</ul>
+<p>to:</p>
+<blockquote class="blockquote">
+<p>a structured capability.</p>
+</blockquote>
+</section>
+<section id="meta-model-of-modeling" class="level2" data-number="17.11">
+<h2 data-number="17.11" class="anchored" data-anchor-id="meta-model-of-modeling"><span class="header-section-number">17.11</span> Meta-Model of Modeling</h2>
+<p>The modeling process itself can be represented as a meta-model:</p>
+<pre><code>Modeling System:
+
+Input:
+  - Domain / Reality
+
+Process:
+  - Decomposition
+  - Abstraction
+  - Structuring
+  - Parameterization
+  - Composition
+
+Output:
+  - Reusable System</code></pre>
+<p>This meta-model can be applied to:</p>
+<ul>
+<li>any domain,</li>
+<li>any system,</li>
+<li>any context.</li>
+</ul>
+</section>
+<section id="why-this-matters" class="level2" data-number="17.12">
+<h2 data-number="17.12" class="anchored" data-anchor-id="why-this-matters"><span class="header-section-number">17.12</span> Why This Matters</h2>
+<p>Without modeling the modeling process:</p>
+<ul>
+<li>capability remains implicit,</li>
+<li>knowledge remains fragmented,</li>
+<li>systems remain inconsistent.</li>
+</ul>
+<p>With it:</p>
+<ul>
+<li>modeling becomes reproducible,</li>
+<li>systems become reliable,</li>
+<li>knowledge becomes transferable.</li>
+</ul>
+<p>Most importantly:</p>
+<blockquote class="blockquote">
+<p>you gain control over how systems are constructed.</p>
+</blockquote>
+</section>
+<section id="closing-line" class="level2" data-number="17.13">
+<h2 data-number="17.13" class="anchored" data-anchor-id="closing-line"><span class="header-section-number">17.13</span> Closing Line</h2>
+<blockquote class="blockquote">
+<p><strong>Modeling creates systems.</strong> <strong>Meta-modeling creates the process that creates systems.</strong> <strong>Once the process is defined, system design becomes repeatable.</strong></p>
+</blockquote>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter15.html" class="pagination-link" aria-label="Scaling Through Composition">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Scaling Through Composition</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter17.html" class="pagination-link" aria-label="Meta-Model DSL">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Meta-Model DSL</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
